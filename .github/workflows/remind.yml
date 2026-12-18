@@ -4,6 +4,10 @@ on:
   schedule:
     # 01:00 UTC = 09:00 Asia/Shanghai, Monday to Friday
     - cron: "0 1 * * 1-5"
+  push:
+    branches: [main]
+    paths:
+      - ".github/triggers/**"
   workflow_dispatch:
     inputs:
       force_date:
